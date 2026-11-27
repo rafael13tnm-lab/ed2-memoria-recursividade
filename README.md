@@ -4,7 +4,7 @@ Trabalho de **Estruturas de Dados 2** da **Unipê**, disciplina do **Prof. Edkal
 
 **Integrantes:** Luan Silveira e Rafael Tavares
 
-**Vídeo de apresentação:** _(adicionar o link do YouTube aqui)_
+**Vídeo de apresentação:** _(https://youtu.be/y3hgFCFFeX0?is=7uPvmBPhu0u_EGFz)_
 
 ---
 
